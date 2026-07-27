@@ -101,6 +101,17 @@ PARTNERS = {
         "emails": ["disha.seth@zomato.com"],
         "default_ad_unit": "Zomato Rewards",
     },
+    "Jio": {
+        "code": "JIO",
+        "publisher_name": "",
+        "billing_address": "",
+        "pan": "",
+        "gstin": "",
+        "contact_name": "Shreyas Trapasia",
+        "phone": "8369099245",
+        "emails": ["shreyas.trapasia@ril.com"],
+        "default_ad_unit": "Jio Rewards",
+    },
 }
 
 
