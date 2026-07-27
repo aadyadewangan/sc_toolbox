@@ -103,9 +103,9 @@ PARTNERS = {
     },
     "Jio": {
         "code": "JIO",
-        "publisher_name": "",
-        "billing_address": "",
-        "pan": "",
+        "publisher_name": "Jio Platforms Limited",
+        "billing_address": "13, IV, Maker Chamber, Nariman Point, Mumbai, Mumbai City, Maharashtra, 400021",
+        "pan": "AAECJ6878N",
         "gstin": "",
         "contact_name": "Shreyas Trapasia",
         "phone": "8369099245",
