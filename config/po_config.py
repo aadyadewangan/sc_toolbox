@@ -112,6 +112,17 @@ PARTNERS = {
         "emails": ["shreyas.trapasia@ril.com"],
         "default_ad_unit": "Jio Rewards",
     },
+    "Swiggy": {
+        "code": "SWG",
+        "publisher_name": "SWIGGY LIMITED",
+        "billing_address": "3rd to 6th Floor, Tower 1, Sy No. 14 & 158, Sumadhura Capitol Towers, Pattandur Agrahara Village, Whitefield, Bengaluru Urban, Karnataka, 560066",
+        "pan": "AAFCB7707D",
+        "gstin": "29AAFCB7707D1ZQ",
+        "contact_name": "Ayush Mishra",
+        "phone": "9322335573",
+        "emails": ["ayush.mishra2@swiggy.in"],
+        "default_ad_unit": "Swiggy",
+    },
 }
 
 
