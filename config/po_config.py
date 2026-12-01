@@ -96,9 +96,9 @@ PARTNERS = {
         "billing_address": "",
         "pan": "",
         "gstin": "",
-        "contact_name": "Disha Seth",
-        "phone": "8875346498",
-        "emails": ["disha.seth@zomato.com"],
+        "contact_name": "Kshitiz Kain",
+        "phone": "8441944621",
+        "emails": ["kshitiz.kain@zomato.com"],
         "default_ad_unit": "Zomato Rewards",
     },
     "Jio": {
