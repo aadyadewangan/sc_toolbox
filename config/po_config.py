@@ -123,6 +123,17 @@ PARTNERS = {
         "emails": ["ayush.mishra2@swiggy.in"],
         "default_ad_unit": "Swiggy",
     },
+    "Cheggout": {
+        "code": "CHG",
+        "publisher_name": "CHEGGOUT SERVICES PRIVATE LIMITED",
+        "billing_address": "Door Number 4-1-143/1A (10) Vertex Workspace,  Gateway Building, Above Kalyan Jewellers, MG  Road, Mangalore, Karnataka, India, 575003",
+        "pan": "AAHCC2430J",
+        "gstin": "29AAHCC2430J1ZO",
+        "contact_name": "Lakshit Arora",
+        "phone": "8505985148",
+        "emails": ["lakshit@cheggout.com"],
+        "default_ad_unit": "Cheggout",
+    },
 }
 
 
